@@ -10,7 +10,7 @@ Este proyecto consiste en el desarrollo del clásico juego **Piedra, Papel o Tij
 * **Control de versiones:** Git y GitHub
 
 ## Librerías Utilizadas
-* **`random` (Librería estándar de Python):** Se utiliza esta librería nativa mediante la función `random.choice()` para que la computadora elija su jugada (Piedra, Papel o Tijera) de forma totalmente aleatoria en cada ronda, evitando que el resultado sea predecible. No requiere instalación externa.
+* **`random` (Librería estándar de Python):** Se utiliza esta librería nativa mediante la función `random.randint(1, 3)` para que la computadora elija su jugada (Piedra, Papel o Tijera) de forma totalmente aleatoria en cada ronda, evitando que el resultado sea predecible. No requiere instalación externa.
 
 ## Estructura del Repositorio
 * `1_diagrama_menu.png`: Diagrama de flujo que representa la lógica condicional del menú principal (`if / elif / else`).
