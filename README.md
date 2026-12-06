@@ -14,8 +14,9 @@ Este proyecto consiste en el desarrollo del clásico juego **Piedra, Papel o Tij
 
 ## Estructura del Repositorio
 * `1_diagrama_menu.png`: Diagrama de flujo que representa la lógica condicional del menú principal (`if / elif / else`).
-* `2_diagrama_logica_juego.png`: Diagrama de flujo que detalla la evaluación de quién gana cada ronda.
-* `juego.py`: Código fuente del programa en Python.
+* `2_diagrama_logica_juego.png`: Diagrama de flujo que detalla el inicio y jugadas de la ronda.
+* `3_diagrama_logica_juego.png`: Diagrama de flujo que detalla la evaluación de quién gana cada ronda.
+* `Piedra-papel-tijera.py`: Código fuente del programa en Python.
 
 ## Autor
-* **David Antonio Mantilla González** - Estudiante de Ingeniería en Sistemas de Información (UIDE)
+* **David Mantilla** - Estudiante de Ingeniería en Sistemas de Información
