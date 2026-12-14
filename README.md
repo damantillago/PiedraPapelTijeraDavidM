@@ -38,4 +38,4 @@ Proyecto Integrador
 
 ## Autor y Fecha
 * **Integrante:** David Mantilla – Estudiante de Ingeniería en Sistemas de Información
-* **Fecha:** Diciembre, 2026
+* **Fecha:** 13 Diciembre, 2026
