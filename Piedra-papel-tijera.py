@@ -1,5 +1,4 @@
-import random
-
+import Libreriappt
 
 victorias = 0
 derrotas = 0
@@ -7,20 +6,14 @@ empates = 0
 opc = ""
 
 while opc != "4":
-    print("\n=========== BIENVENIDO A PIEDRA, PAPEL O TIJERA ===========")
-    print("1. Jugar")
-    print("2. Ver reglas")
-    print("3. Resultados finales")
-    print("4. Salir")
-
-    opc = input("Elige una opción (1-4): ")
+    opc = Libreriappt.mostrar_menu()
 
     if opc == "1":
         print("Iniciando partida...")
         print("1. Piedra | 2. Papel | 3. Tijera")
         jugador = input("Elige tu jugada (1-3): ")
-       
-        pc = str(random.randint(1, 3))
+        
+        pc = Libreriappt.jugada_computadora()
 
         if pc == "1":
             print("La computadora eligió: Piedra")
@@ -29,14 +22,15 @@ while opc != "4":
         else:
             print("La computadora eligió: Tijera")
 
-        
-        if jugador == pc:
-            print("¡Empate!")
+        resultado = Libreriappt.evaluar_ganador(jugador, pc)
+
+        if resultado == "empate":
+            print("Empate")
             empates = empates + 1
-        elif (jugador == "1" and pc == "3") or (jugador == "2" and pc == "1") or (jugador == "3" and pc == "2"):
-            print("¡Ganaste la ronda!")
+        elif resultado == "ganaste":
+            print("Ganaste la ronda")
             victorias = victorias + 1
-        elif jugador == "1" or jugador == "2" or jugador == "3":
+        elif resultado == "perdiste":
             print("Perdiste la ronda.")
             derrotas = derrotas + 1
         else:
@@ -48,6 +42,6 @@ while opc != "4":
         print(f"Marcador -> Victorias: {victorias} | Derrotas: {derrotas} | Empates: {empates}")
     elif opc == "4":
         print(f"Resultados finales -> Victorias: {victorias} | Derrotas: {derrotas} | Empates: {empates}")
-        print("¡Gracias por jugar!")
+        print("Gracias por jugar")
     else:
         print("Opción inválida.")
